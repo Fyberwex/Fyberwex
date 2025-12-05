@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there 👋 me Fyber.
+he/him – A simple programmer
+<center>
+I’m a new‑to‑the‑field programmer studying Computer Science at IAU - Iran. 
+<br>
+<br>
+<pre>
+Keep in mind that this is not a portfolio! im treating my github more like a place to learn, connect, test and create.
+</pre>
+</center>
 
-<!--
-**Fyberwex/Fyberwex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 Currently learning: 
 
-Here are some ideas to get you started:
+- Javascript
+ <pre>
+Alongside HTML & CSS, Javascript is my top priority right now due to the projects i have in mind.</pre>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+<pre>Focusing on basics since it's not urgent in my current state.</pre>
+
+- C++
+<pre>I have to learn it because of university! still no real progress, but i keep you updated.</pre>
