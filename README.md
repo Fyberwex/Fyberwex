@@ -1,7 +1,8 @@
-## Hi there 👋 me Fyber.
-he/him – A simple programmer
+<h1>👋 me Fyber. </h1>
+
+he/him – Programming, Design and Video Editing
 <center>
-I’m a new‑to‑the‑field programmer studying Computer Science at IAU - Iran. 
+Currently studying Computer Engineering at Islamic Azad University (IAU). 
 <br>
 <br>
 <pre>
@@ -9,14 +10,21 @@ Keep in mind that this is not a portfolio! im treating my github more like a pla
 </pre>
 </center>
 
-## 🌱 Currently learning: 
+## 🌱 Now im focusing on:
 
 - Javascript
  <pre>
 Alongside HTML & CSS, Javascript is my top priority right now due to the projects i have in mind.</pre>
 
-- Python
-<pre>Focusing on basics since it's not urgent in my current state.</pre>
+- Lua
+<pre>My use for OBS is growing since i started streaming. Now i want to tailor it to my liking. 
+ By learning Lua, i might be able to do so.</pre>
 
-- C++
-<pre>I have to learn it because of university! still no real progress, but i keep you updated.</pre>
+<br>
+<br>
+
+## REACH OUT
+
+<center>
+You can find me on discord and Telegram with the id @Fyberwex.
+</center>
